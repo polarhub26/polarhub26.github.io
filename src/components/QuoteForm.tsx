@@ -65,12 +65,12 @@ export function QuoteForm({ settings, services }: QuoteFormProps) {
     <section className="quote-section section-shell" id="quote">
       <div className="container quote-grid">
         <div className="quote-copy">
-          <SectionHeading eyebrow="Get a quotation" title="Tell us what your printer is doing" align="left" />
-          <p>Include the printer brand, model and exact error. Clear information helps us advise you faster.</p>
+          <SectionHeading eyebrow="Get a quotation" title="Tell us what your phone is doing" align="left" />
+          <p>Include your phone brand, model and the fault you are experiencing. Clear information helps us assess the repair request.</p>
           <ul>
-            <li><CheckCircle2 />Your details can be recorded in the private admin Sheet.</li>
-            <li><CheckCircle2 />WhatsApp opens with the same information prepared.</li>
-            <li><CheckCircle2 />Attach printer photos manually after WhatsApp opens.</li>
+            <li><CheckCircle2 />Your request can be recorded in the private admin Sheet.</li>
+            <li><CheckCircle2 />WhatsApp opens with your repair details prepared.</li>
+            <li><CheckCircle2 />You can attach photos of the phone damage in WhatsApp.</li>
           </ul>
           <a className="quote-direct" href={`tel:${settings.phoneDial}`}><MessageCircle />Prefer to call? {settings.phoneDisplay}</a>
         </div>
@@ -85,12 +85,12 @@ export function QuoteForm({ settings, services }: QuoteFormProps) {
             <label>Preferred contact<select name="preferredContact" value={quote.preferredContact} onChange={(event) => update("preferredContact", event.target.value)}><option>WhatsApp</option><option>Phone call</option><option>Email</option></select></label>
           </div>
           <div className="form-row">
-            <label>Printer brand<input name="brand" value={quote.brand} onChange={(event) => update("brand", event.target.value)} required maxLength={60} placeholder="For example: Epson" /></label>
-            <label>Printer model<input name="model" value={quote.model} onChange={(event) => update("model", event.target.value)} required maxLength={80} placeholder="For example: L3150" /></label>
+            <label>Phone brand<input name="brand" value={quote.brand} onChange={(event) => update("brand", event.target.value)} required maxLength={60} placeholder="For example: Samsung, Hisense, Huawei" /></label>
+            <label>Phone model<input name="model" value={quote.model} onChange={(event) => update("model", event.target.value)} required maxLength={80} placeholder="Enter the exact model if known" /></label>
           </div>
           <label>Service required<select name="service" value={quote.service} onChange={(event) => update("service", event.target.value)} required><option value="">Select a service</option>{services.map((service) => <option key={service.id}>{service.title}</option>)}</select></label>
-          <label>Describe the problem<textarea name="problem" value={quote.problem} onChange={(event) => update("problem", event.target.value)} required maxLength={1200} rows={5} placeholder="Include the exact error message and what happened before the problem started." /></label>
-          <label>Optional photo<input name="printerPhoto" type="file" accept="image/*" onChange={(event) => update("imageFileName", event.target.files?.[0]?.name ?? "")} /><small>The file is not uploaded automatically. Attach it manually when WhatsApp opens.</small></label>
+          <label>Describe the problem<textarea name="problem" value={quote.problem} onChange={(event) => update("problem", event.target.value)} required maxLength={1200} rows={5} placeholder="Describe the fault, damage, symptoms and when it started." /></label>
+          <label>Optional photo<input name="phonePhoto" type="file" accept="image/*" onChange={(event) => update("imageFileName", event.target.files?.[0]?.name ?? "")} /><small>The photo is not uploaded automatically. Attach it manually when WhatsApp opens.</small></label>
           <label className="honeypot" aria-hidden="true">Company<input name="company" tabIndex={-1} autoComplete="off" value={quote.company} onChange={(event) => update("company", event.target.value)} /></label>
           <button className="button button--primary form-submit" type="submit" disabled={status === "sending"}>
             {status === "sending" ? <LoaderCircle className="spin" /> : <Send />} Send request & open WhatsApp
