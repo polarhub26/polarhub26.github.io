@@ -1,5 +1,8 @@
 import {
   Award,
+  BatteryCharging,
+  Camera,
+  Cpu,
   CalendarDays,
   CheckCircle2,
   Clock3,
@@ -9,6 +12,9 @@ import {
   MessageCircleMore,
   PackageCheck,
   Printer,
+  Smartphone,
+  PlugZap,
+  Volume2,
   RefreshCcw,
   SearchCheck,
   ShieldCheck,
@@ -23,6 +29,12 @@ import type { IconName } from "../types";
 // Add a new imported icon and map entry before using a new name in Sheets.
 const icons: Record<IconName, LucideIcon> = {
   printer: Printer,
+  smartphone: Smartphone,
+  battery: BatteryCharging,
+  charging: PlugZap,
+  camera: Camera,
+  volume: Volume2,
+  cpu: Cpu,
   refresh: RefreshCcw,
   trash: Trash2,
   droplet: Droplets,
