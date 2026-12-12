@@ -160,9 +160,9 @@ svg { flex: 0 0 auto; }
 /* Service and statistics */
 .quick-services { position: relative; z-index: 3; margin-top: -52px; padding-top: 0; background: transparent; }
 .quick-services .container { padding: 58px 32px 34px; border: 1px solid var(--line); border-radius: 24px; background: var(--white); box-shadow: var(--shadow-lg); }
-.service-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; }
-.service-card { display: flex; min-height: 235px; flex-direction: column; padding: 20px 17px; border: 0; border-right: 1px solid var(--line); border-radius: 0; background: var(--white); transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
-.service-card:last-child { border-right: 0; }
+.service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.service-card { display: flex; min-height: 220px; flex-direction: column; padding: 24px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+.service-card:last-child { border-right: 1px solid var(--line); }
 .service-card:hover { transform: translateY(-5px); border-color: #9bd7ff; box-shadow: var(--shadow-sm); }
 .icon-tile { display: grid; width: 54px; height: 54px; place-items: center; border-radius: 15px; color: var(--blue-600); background: var(--blue-100); }
 .service-card h3 { margin: 18px 0 8px; color: var(--navy-900); font-size: 1.1rem; }
@@ -181,7 +181,7 @@ svg { flex: 0 0 auto; }
 
 /* Catalogues */
 .catalogue-section { background: var(--surface); }
-.catalogue-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.catalogue-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .catalogue-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--white); box-shadow: var(--shadow-sm); transition: transform 180ms ease; }
 .catalogue-card:hover { transform: translateY(-5px); }
 .catalogue-card__media { display: grid; height: 132px; place-items: center; overflow: hidden; color: var(--blue-500); background: radial-gradient(circle at 70% 20%, rgba(0,163,255,.42), transparent 28%), linear-gradient(135deg, var(--navy-950), #083984); }
