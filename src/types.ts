@@ -2,6 +2,12 @@
 // If you add a Sheet column that the website must use, add the matching field here.
 export type IconName =
   | "printer"
+  | "smartphone"
+  | "battery"
+  | "charging"
+  | "camera"
+  | "volume"
+  | "cpu"
   | "refresh"
   | "trash"
   | "droplet"
