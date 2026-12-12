@@ -1,4 +1,4 @@
-import { ArrowRight, Building2, Check, Printer, ShieldCheck, Sparkles, Wrench } from "lucide-react";
+import { ArrowRight, BatteryCharging, Building2, Check, Smartphone, ShieldCheck, Sparkles, Wrench } from "lucide-react";
 import type { BrandItem, GalleryItem, ProcessItem, SiteSettings } from "../types";
 import { Icon } from "./Icon";
 import { SectionHeading } from "./SectionHeading";
@@ -13,15 +13,15 @@ export function About({ settings }: { settings: SiteSettings }) {
         <div className="about-visual" aria-hidden="true">
           <div className="workshop-sign"><span className="brand__mark">PH</span><strong>POLAR HUB</strong><small>{settings.tagline}</small></div>
           <div className="workbench">
-            <div><Printer /><span>Printer care</span></div>
-            <div><Wrench /><span>Technical repair</span></div>
+            <div><Smartphone /><span>Android repairs</span></div>
+            <div><BatteryCharging /><span>Device care</span></div>
             <div><ShieldCheck /><span>Clear advice</span></div>
           </div>
         </div>
         <div className="about-copy">
-          <SectionHeading eyebrow="About us" title="Your printer, our priority." align="left" />
-          <p>Polar Hub Creations n Solutions provides printer troubleshooting, repairs, resets, diagnostics and practical IT support from Soshanguve, Pretoria.</p>
-          <p>We explain the issue and available options clearly so you can make an informed decision before work continues.</p>
+          <SectionHeading eyebrow="About us" title="Practical tech support. Repairs you can understand." align="left" />
+          <p>Polar Hub Creations n Solutions provides Android phone diagnostics, repairs, software support and practical technology services from Soshanguve, Pretoria.</p>
+          <p>From screen and battery problems to charging faults and software issues, we assess the device and explain the available options before work continues. Printer and general technical support remain part of our wider service offering.</p>
           <div className="trust-grid">
             <div><Building2 /><span><strong>Professional</strong><small>Organised technical assistance</small></span></div>
             <div><Sparkles /><span><strong>Reliable</strong><small>Clear service communication</small></span></div>
@@ -60,7 +60,7 @@ export function Brands({ brands }: { brands: BrandItem[] }) {
   return (
     <section className="brands-section section-shell" id="brands">
       <div className="container">
-        <SectionHeading eyebrow="Supported brands" title="Support for popular printer brands" description="Contact us with the exact model because service availability differs by printer." />
+        <SectionHeading eyebrow="Device support" title="Android phone repair support" description="Tell us the phone brand and exact model so we can confirm the repair options." />
         <div className="brand-list">
           {brands.map((brand) => {
             const imageUrl = resolveImageUrl(brand.imageUrl);
@@ -79,7 +79,7 @@ export function Gallery({ gallery }: { gallery: GalleryItem[] }) {
   return (
     <section className="gallery-section section-shell" id="gallery">
       <div className="container">
-        <SectionHeading eyebrow="Our work" title="Printer support in action" description="Service images can be managed from the private Google Sheet." />
+        <SectionHeading eyebrow="Our work" title="Repair work and technical support" description="Add your own approved repair photos in the private Google Sheet gallery." />
         <div className="gallery-grid">
           {gallery.map((item, index) => {
             const imageUrl = resolveImageUrl(item.imageUrl);
